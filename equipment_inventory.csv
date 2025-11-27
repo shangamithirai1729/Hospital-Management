@@ -1,0 +1,7 @@
+Equipment_ID,Equipment_Name,Department,Total_Units,Units_Working,Units_Need_Repair
+E001,ECG Machine,Cardiology,5,4,1
+E002,Ventilator,ICU,8,7,1
+E003,X-Ray,Imaging,2,2,0
+E004,Ultrasound,Obstetrics,3,3,0
+E005,Defibrillator,Emergency,4,3,1
+E006,Blood Analyzer,Pathology,2,1,1

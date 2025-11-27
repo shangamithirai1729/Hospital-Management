@@ -1,0 +1,9 @@
+Staff_ID,Name,Role,Department,Shift,On_Duty
+S001,Dr. Asha,Doctor,General,Day,Yes
+S002,Dr. Kumar,Doctor,ICU,Night,No
+S003,Nurse Meena,Nurse,ICU,Day,Yes
+S004,Nurse Rohit,Nurse,Maternity,Night,No
+S005,Lab Tech Ramesh,Lab Technician,Pathology,Day,Yes
+S006,Receptionist Priya,Admin,Front Desk,Day,Yes
+S007,Janitor Raj,Support,Maintenance,Day,Yes
+S008,Pharmacist Anita,Pharmacy,Pharmacy,Day,Yes

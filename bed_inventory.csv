@@ -1,0 +1,6 @@
+Ward,Total_Beds,Occupied_Beds,Available_Beds
+General,50,38,12
+ICU,10,9,1
+Maternity,20,15,5
+Pediatrics,15,10,5
+Isolation,5,2,3
